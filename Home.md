@@ -7,9 +7,9 @@
 
 &nbsp;
 
-Sorry, under construction.
-Please refer to the following (in Japanese) instead.
-&nbsp; &nbsp; https://github.com/spoolkitamura/rbpad3-doc-jp/wiki
+Sorry, under construction.  
+Please refer to the following (in Japanese) instead.  
+&nbsp; &nbsp; https://github.com/spoolkitamura/rbpad3-doc-jp/wiki  
 
 &nbsp;
 
