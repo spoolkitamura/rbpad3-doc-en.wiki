@@ -9,7 +9,7 @@
 
 Sorry, under construction.
 Please refer to the following (in Japanese) instead.
-  https://github.com/spoolkitamura/rbpad3-doc-jp/wiki
+&nbsp; &nbsp; https://github.com/spoolkitamura/rbpad3-doc-jp/wiki
 
 &nbsp;
 
